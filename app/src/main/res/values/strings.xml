@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">يلا كورة</string>
+    <string name="tab_matches">المباريات</string>
+    <string name="tab_news">الأخبار</string>
+    <string name="tab_predictions">التوقعات</string>
+
+    <string name="matches_title">مباريات اليوم</string>
+    <string name="matches_subtitle">مرتبة حسب أقوى البطولات • بتوقيت مصر</string>
+    <string name="egypt_time_label">بتوقيت مصر</string>
+    <string name="day_yesterday">أمس</string>
+    <string name="day_today">اليوم</string>
+    <string name="day_tomorrow">غداً</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_live">مباشر</string>
+    <string name="filter_finished">انتهت</string>
+    <string name="filter_upcoming">قادمة</string>
+    <string name="search_matches_hint">ابحث عن فريق أو بطولة...</string>
+    <string name="no_matches_title">لا توجد مباريات في هذا التصنيف</string>
+    <string name="no_matches_subtitle">جرّب تغيير اليوم أو إزالة الفلتر لعرض بطولات أخرى</string>
+    <string name="retry_button">إعادة المحاولة</string>
+    <string name="refresh_button">تحديث</string>
+    <string name="live_badge">مباشر</string>
+    <string name="status_finished">انتهت</string>
+    <string name="status_halftime">استراحة</string>
+    <string name="status_postponed">مؤجلة</string>
+    <string name="predict_this_match">توقع النتيجة</string>
+
+    <string name="theme_picker_title">اختر مظهر التطبيق</string>
+    <string name="theme_picker_subtitle">أي سمة تفضل استخدامها في يلا كورة؟ يمكنك تغييرها لاحقاً في أي وقت.</string>
+    <string name="theme_dark_title">الوضع الداكن (الأسود)</string>
+    <string name="theme_dark_desc">مظهر ليلي مريح للعين بألوان الملاعب</string>
+    <string name="theme_light_title">الوضع الفاتح (الأبيض)</string>
+    <string name="theme_light_desc">مظهر نهاري ناصع وواضح</string>
+    <string name="toggle_theme_desc">تغيير مظهر التطبيق</string>
+
+    <string name="tab_overview">التفاصيل</string>
+    <string name="tab_lineups">التشكيلات</string>
+    <string name="tab_stats">الإحصائيات</string>
+    <string name="starting_xi">التشكيل الأساسي</string>
+    <string name="substitutes">البدلاء</string>
+    <string name="formation_label">الخطة</string>
+    <string name="no_lineups_yet">لم تُعلن التشكيلات الرسمية بعد، تُنشر عادةً قبل انطلاق المباراة بحوالي ساعة.</string>
+    <string name="no_stats_yet">لا توجد إحصائيات متاحة لهذه المباراة حالياً.</string>
+    <string name="big_match_badge">قمة كبرى</string>
+
+    <string name="news_title">أخبار الكرة</string>
+    <string name="news_subtitle">آخر الأخبار وسوق الانتقالات</string>
+    <string name="news_all">كل الأخبار</string>
+    <string name="news_transfers">الانتقالات</string>
+    <string name="news_leagues">أخبار البطولات</string>
+    <string name="transfer_badge">انتقالات</string>
+    <string name="read_full_article">قراءة الخبر كاملاً</string>
+    <string name="close_button">إغلاق</string>
+    <string name="no_news_title">لا توجد أخبار حالياً</string>
+
+    <string name="predictions_title">توقعات يلا كورة</string>
+    <string name="predictions_subtitle">سجّل دخولك وتوقّع نتائج المباريات واجمع النقاط</string>
+    <string name="login_tab">تسجيل الدخول</string>
+    <string name="register_tab">حساب جديد</string>
+    <string name="username_label">اسم المستخدم</string>
+    <string name="display_name_label">الاسم الظاهر</string>
+    <string name="password_label">كلمة المرور</string>
+    <string name="favorite_team_label">فريقك المفضل (اختياري)</string>
+    <string name="login_button">دخول</string>
+    <string name="register_button">إنشاء الحساب والدخول</string>
+    <string name="logout_button">تسجيل الخروج</string>
+    <string name="local_storage_note">يتم حفظ حسابك وتوقعاتك بأمان على هذا الجهاز</string>
+    <string name="points_label">نقطة</string>
+    <string name="exact_hits_label">توقع صحيح</string>
+    <string name="winner_hits_label">فائز صحيح</string>
+    <string name="save_prediction">حفظ التوقع</string>
+    <string name="prediction_saved">تم حفظ توقعك</string>
+    <string name="your_prediction">توقعك</string>
+    <string name="my_predictions_history">سجل توقعاتي</string>
+    <string name="upcoming_to_predict">مباريات متاحة للتوقع</string>
+</resources>

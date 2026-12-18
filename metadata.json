@@ -1,0 +1,6 @@
+{
+  "name": "يلا كورة",
+  "description": "يلا كورة - نتائج مباريات دوريات العالم مرتبة حسب الأقوى، أخبار كرة القدم والانتقالات، وتوقعات المباريات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
